@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Privacy Policy — PatternAlarm</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy Policy for PatternAlarm: what data we collect, why, and how to delete it.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="wordmark">PatternAlarm</span>
+    </a>
+  </header>
+
+  <p class="eyebrow">Legal</p>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: August 14, 2026</p>
+  <p class="lede">PatternAlarm is a row-counter and reminder app for knitters and crocheters. It's built to work entirely on your device — this policy explains exactly what leaves your phone, when, and why, in plain language.</p>
+
+  <div class="card">
+    <p><strong>The short version:</strong> everything you enter — projects, patterns, row counts, notes, session history — is stored only on your device unless you explicitly turn on Sync. We don't run ads, we don't use analytics or tracking SDKs, and we never sell your data.</p>
+  </div>
+
+  <section>
+    <h2>1. Data stored only on your device</h2>
+    <p>By default, PatternAlarm works fully offline. Everything you create lives in a local database on your phone and never leaves it:</p>
+    <ul>
+      <li>Project names, craft type, row counts and notes</li>
+      <li>Pattern rules and events you add (increases, color changes, custom alerts, etc.)</li>
+      <li>Session history (start/end time, rows completed, corrections)</li>
+      <li>App settings (haptics, sound, alert timing) and your subscription status</li>
+    </ul>
+    <p>We — the developer of PatternAlarm — have no access to this data unless you turn on Sync (below) or you choose to send it to us yourself (for example, by emailing us an exported file for support).</p>
+  </section>
+
+  <section>
+    <h2>2. If you turn on Sync (optional)</h2>
+    <p>Sync is off by default. If you choose <strong>Settings → Sync → Sign in with Apple</strong>, three things happen:</p>
+    <ul>
+      <li><strong>Apple</strong> asks you to confirm sharing your name and email with us (you can choose to hide your real email — Apple will generate a private relay address instead).</li>
+      <li>We create an account for you with <strong>Supabase</strong>, our database provider, identified by that Apple credential.</li>
+      <li>The same project/rule/session data described in Section 1 is copied to our Supabase database so it can sync across your devices.</li>
+    </ul>
+    <p>Sync is additive, not required: every feature of PatternAlarm — including Focus Mode and alerts — works fully offline, with or without an account, and is never blocked waiting on a network request.</p>
+    <p>Synced data is protected by database-level access rules (Row Level Security) so only your signed-in account can read or write your own rows. Data in transit is encrypted (HTTPS).</p>
+  </section>
+
+  <section>
+    <h2>3. Purchases &amp; subscriptions</h2>
+    <p>PatternAlarm offers optional in-app purchases (PatternAlarm Pro, annual or lifetime). Payment is handled entirely by Apple through the App Store — <strong>we never see or store your card details.</strong></p>
+    <p>To keep your Pro status in sync (including across devices, if you use Sync), we use <strong>RevenueCat</strong> as our subscription-management processor. RevenueCat receives an anonymous app-user identifier and your purchase/transaction status from Apple — not your name, email, or payment information — solely to validate your entitlement.</p>
+  </section>
+
+  <section>
+    <h2>4. Notifications</h2>
+    <p>PatternAlarm can alert you before a special row while the app is in the background. These notifications are scheduled and delivered <strong>entirely on your device</strong> — nothing about your patterns or schedule is sent to any server to make this work.</p>
+  </section>
+
+  <section>
+    <h2>5. What we don't do</h2>
+    <ul>
+      <li>No advertising, and no ad networks embedded in the app</li>
+      <li>No analytics or crash-reporting SDKs, and no behavioral tracking</li>
+      <li>No access to your camera, microphone, location, contacts, or photo library — PatternAlarm never requests these permissions</li>
+      <li>We never sell, rent, or share your personal information for marketing purposes</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Exporting &amp; deleting your data</h2>
+    <table>
+      <tr><th>Action</th><th>Where</th><th>What it does</th></tr>
+      <tr>
+        <td>Export Data</td>
+        <td>Settings → Data &amp; Privacy</td>
+        <td>Generates a JSON file of your projects, rules and sessions, shared via the standard share sheet. You choose where it goes.</td>
+      </tr>
+      <tr>
+        <td>Delete Account &amp; All Data</td>
+        <td>Settings → Data &amp; Privacy</td>
+        <td>Immediately and permanently deletes your projects, rules and sessions <strong>on this device</strong> — and, if you've signed in with Apple, permanently deletes your account and every synced row on our servers too, in the same step.</td>
+      </tr>
+    </table>
+    <p>If you're not signed in, there's nothing on our servers to delete — everything only ever existed on your device. Either way, deletion is immediate and can't be undone.</p>
+    <p>Your free-project usage count is not affected by deletion — it tracks lifetime project creation, independent of your current project list, so it doesn't reset if you delete a project.</p>
+  </section>
+
+  <section>
+    <h2>7. Third-party services we rely on</h2>
+    <p>These providers process limited data on our behalf, only as described above. We recommend reading their own privacy policies for full detail on how they handle data:</p>
+    <ul>
+      <li><strong>Apple Inc.</strong> — Sign in with Apple, App Store purchases, and local notification delivery. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></li>
+      <li><strong>Supabase, Inc.</strong> — optional cloud database and authentication, used only if you enable Sync. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></li>
+      <li><strong>RevenueCat, Inc.</strong> — subscription and purchase-entitlement management. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>8. Data retention</h2>
+    <p>On-device data is kept until you delete it or uninstall the app. If you use Sync, synced data is kept on our servers until you delete your account in-app (Section 6) — at which point it's removed immediately, not just deactivated.</p>
+  </section>
+
+  <section>
+    <h2>9. Children's privacy</h2>
+    <p>PatternAlarm is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has provided us data (for example, via Sync), contact us and we'll delete it.</p>
+  </section>
+
+  <section>
+    <h2>10. Your rights</h2>
+    <p>Wherever you live, you can access your data at any time (Export Data) and delete it in-app (Section 6). If you're in the European Economic Area, the UK, or California, you may also have additional rights under GDPR, UK GDPR, or the CCPA — including the right to request a copy of what we hold about you or correct it. We don't sell personal information, so there's nothing to opt out of in that sense. To exercise any of these rights, contact us using the email below.</p>
+  </section>
+
+  <section>
+    <h2>11. Changes to this policy</h2>
+    <p>If we make material changes to how PatternAlarm handles data, we'll update the date at the top of this page and, where appropriate, note it in the app's release notes. Continued use of PatternAlarm after a change means you accept the updated policy.</p>
+  </section>
+
+  <section>
+    <h2>12. Contact</h2>
+    <p>PatternAlarm is developed independently. For any privacy question or data request, email <a href="mailto:hoangxuanbinhcntt@gmail.com">hoangxuanbinhcntt@gmail.com</a>.</p>
+  </section>
+
+  <a class="crosslink" href="terms-of-service.html">
+    <div>
+      <div class="t">Terms of Service</div>
+      <div class="s">Subscriptions, acceptable use, and disclaimers</div>
+    </div>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
+
+  <footer class="bottom">
+    <a href="index.html">← Back to Legal</a>
+  </footer>
+</div>
+</body>
+</html>
