@@ -49,22 +49,12 @@ header.top {
 }
 
 .mark {
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  border: 2px solid var(--ink);
-  position: relative;
+  width: 28px;
+  height: 28px;
+  border-radius: 22%;
   flex: none;
-}
-.mark::after {
-  content: "";
-  position: absolute;
-  left: 3px;
-  right: 3px;
-  top: 50%;
-  height: 2px;
-  background: var(--ink);
-  transform: translateY(-50%) rotate(-45deg);
+  display: block;
+  object-fit: cover;
 }
 
 .wordmark {
